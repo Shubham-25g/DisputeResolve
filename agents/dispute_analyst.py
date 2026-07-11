@@ -10,7 +10,7 @@ elif os.path.exists("../.env"):
 
 class DisputeAnalystAgent:
     def __init__(self):
-        self.llm = ChatMistralAI(model="mistral-large-latest", temperature=0.0)
+        self.llm = ChatMistralAI(model="mistral-medium-latest", temperature=0.0)
 
     def extract_claim_entities(self, claim_text: str, claimed_merchant: str) -> str:
         system_prompt = """You are an elite NLP Data Extraction Analyst specialized in transaction compliance tracking frameworks.

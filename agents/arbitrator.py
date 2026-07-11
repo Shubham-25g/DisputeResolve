@@ -10,7 +10,7 @@ elif os.path.exists("../.env"):
 
 class DisputeArbitratorAgent:
     def __init__(self):
-        self.llm = ChatMistralAI(model="mistral-large-latest", temperature=0.1)
+        self.llm = ChatMistralAI(model="mistral-medium-latest", temperature=0.1)
 
     def adjudicate_claim(self, structured_facts: str, merchant_policy: str) -> str:
         system_prompt = """You are an automated AI Arbitrator operating within a major payment processing network.
